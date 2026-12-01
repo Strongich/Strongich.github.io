@@ -33,7 +33,7 @@ author_profile: true
     <li>✅ GRPO: treat explicit <code>max_tool_calling_iterations=0</code> as zero, not unlimited — <a href="https://github.com/huggingface/trl/pull/6423">PR #6423</a></li>
     <li>🕒 GRPO + RLOO: feed vLLM unexpanded image placeholders (vLLM VLM fix 1/2) — <a href="https://github.com/huggingface/trl/pull/6718">PR #6718</a></li>
     <li>🕒 GRPO + RLOO: un-expand tool-returned images (vLLM VLM fix 2/2) — <a href="https://github.com/huggingface/trl/pull/6719">PR #6719</a></li>
-    <li>🕒 GRPO + RLOO + Distillation: fix multi-process tool loops in vLLM server mode — <a href="https://github.com/huggingface/trl/pull/6673">PR #6673</a></li>
+    <li>✅ Fix multi-process tool loops with vLLM server and tensor-parallel colocate in GRPO and distillation — <a href="https://github.com/huggingface/trl/pull/6673">PR #6673</a></li>
     <li>🕒 Group iterable datasets per process when Accelerate gives each process its own shards — <a href="https://github.com/huggingface/trl/pull/7697">PR #7697</a></li>
     <li>✅ Respect <code>use_cpu</code> in <code>create_model_from_path</code> device-map default — <a href="https://github.com/huggingface/trl/pull/6295">PR #6295</a></li>
   </ul>
